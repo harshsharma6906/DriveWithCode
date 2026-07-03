@@ -2,7 +2,7 @@
 "Frontend animation demo showcasing a moving car using modern web technologies."
 
 # DriveWithCode 🚗💻
-[View Project](https://harsh2874.github.io/DriveWithCode/)
+[View Project](https://harshsharma6906.github.io/DriveWithCode/)
 
 
 A simple car animation project built using **HTML, CSS, and JavaScript**.  
